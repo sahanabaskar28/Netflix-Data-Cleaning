@@ -28,7 +28,7 @@ To clean and preprocess the Netflix Movies and TV Shows dataset using Python and
 - Duplicate records remaining: 0
 
 ## Output
-The cleaned dataset is available in `output/netflix_cleaned.csv`.
+The cleaned dataset is available in `netflix_cleaned.csv`.
 
 ## Conclusion
 The Netflix dataset was successfully cleaned using Python and Pandas. Missing values were handled, duplicate records were checked, and the cleaned dataset was exported for further analysis.
