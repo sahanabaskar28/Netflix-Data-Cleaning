@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load dataset
-df = pd.read_csv("dataset/netflix_titles.csv")
+df = pd.read_csv("netflix_titles.csv")
 
 # Display first 5 rows
 print(df.head())
@@ -27,7 +27,7 @@ print(df.isnull().sum())
 print("\nDuplicates:", df.duplicated().sum())
 df = df.drop_duplicates()
 print("Dataset Size After Removing Duplicates:", df.shape)
-df.to_csv("output/netflix_cleaned.csv", index=False)
+df.to_csv("netflix_cleaned.csv", index=False)
 print("\nCleaned dataset saved successfully!")
 # Cleaning Summary
 print("\n--- DATA CLEANING SUMMARY ---")
